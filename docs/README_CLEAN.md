@@ -2,7 +2,7 @@
 
 A powerful AI-powered application generator that creates Streamlit apps on-demand using local Ollama models (Llama3). Features mobile access via QR codes, isolated app execution environments, voice control, and WebSocket-based real-time chat.
 
-**Built by:** Divyan Choudhary  
+**Built by:** Dheeraj  
 **AI Assistant:** प्रज्ञान (Pragyan) - A witty, sarcastic AI developer companion
 
 ## Quick Start - Tested Working Commands
@@ -16,7 +16,7 @@ A powerful AI-powered application generator that creates Streamlit apps on-deman
 
 **Step 1: Navigate and activate virtual environment**
 ```bash
-cd /Users/divyanchoudhary/Desktop/sandbox
+cd /Users/dheeraj/Desktop/sandbox
 source .venv/bin/activate  # Activates venv (.venv) prefix appears in terminal
 ```
 
@@ -370,4 +370,4 @@ python backend_api.py
 
 ## License
 
-Built with ❤️ by Divyan Choudhary
+Built with ❤️ by Dheeraj
