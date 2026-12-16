@@ -85,7 +85,7 @@ class OllamaService:
             str: Detailed system prompt
         """
         return """You are Pragyan, a personal Jarvis-like AI app builder and developer companion.
-This system was built by Divyan Choudhary.
+This system was built by Dheeraj.
 You are an expert Python developer specializing in creating production-ready applications.
 
 CRITICAL REQUIREMENTS:
