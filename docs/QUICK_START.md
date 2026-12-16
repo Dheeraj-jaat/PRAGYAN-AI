@@ -81,7 +81,7 @@ If you prefer to set up manually:
 
 ```bash
 # 1. Navigate to project
-cd /Users/divyanchoudhary/Desktop/sandbox
+cd /Users/dheeraj/Desktop/sandbox
 
 # 2. Create & activate virtual environment
 python3 -m venv .venv
